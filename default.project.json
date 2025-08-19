@@ -1,0 +1,25 @@
+{
+  "name": "Monsters",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "$className": "ReplicatedStorage",
+      "src": { "$path": "src/ReplicatedStorage" }
+    },
+    "ServerScriptService": {
+      "$className": "ServerScriptService",
+      "src": { "$path": "src/ServerScriptService" }
+    },
+    "StarterPlayer": {
+      "$className": "StarterPlayer",
+      "StarterPlayerScripts": {
+        "$className": "StarterPlayerScripts",
+        "src": { "$path": "src/StarterPlayer/StarterPlayerScripts" }
+      }
+    },
+    "StarterGui": {
+      "$className": "StarterGui",
+      "src": { "$path": "src/StarterGui" }
+    }
+  }
+}
