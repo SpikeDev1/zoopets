@@ -30,6 +30,13 @@ local function canStart(plr,model)
 	if model:GetAttribute("Locked") then return false end
 	local _,_,_,total,cap=Inventory.totals(plr)
 	if total>=cap then return false end
+	local dropOwner  = model:GetAttribute("DropOwnerId")
+	local unlockAt   = model:GetAttribute("PickupUnlockAt")
+	if dropOwner and unlockAt and plr.UserId == dropOwner then
+		if workspace:GetServerTimeNow() < unlockAt then
+			return false  -- original owner is temporarily blocked
+		end
+	end
 	return true
 end
 local function performCollect(plr,model,Spawns)

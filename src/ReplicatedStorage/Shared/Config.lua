@@ -36,5 +36,6 @@ M.SFX = {
 }
 M.SFX_DEFAULT_VOL = 1
 M.SFX_MAX_DIST    = 160
+M.DROP_LOCK_SEC = 2.5  -- stunned player can’t re-pick their own drops for this long
 
 return M

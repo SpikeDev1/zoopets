@@ -73,6 +73,8 @@ local function dropInventory(plr,pos)
 				m:SetAttribute("SpawnName",nil)
 				m:SetAttribute("Locked",false)
 				m:SetAttribute("LockedBy",nil)
+				m:SetAttribute("DropOwnerId", plr.UserId)
+				m:SetAttribute("PickupUnlockAt", workspace:GetServerTimeNow() + (Config.DROP_LOCK_SEC or 2.5))
 				if not m.PrimaryPart then
 					local pp=m:FindFirstChildWhichIsA("BasePart",true); if pp then m.PrimaryPart=pp end
 				end
