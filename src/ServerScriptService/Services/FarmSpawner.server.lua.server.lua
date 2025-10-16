@@ -149,8 +149,12 @@ local function startForPlayer(plr,farm)
 		local pt=free[math.random(1,#free)]
 		task.spawn(function() showCountdown(pt,20) end)
 		task.wait(20)
-		if farm.Parent and plr.Parent and not pt:GetAttribute("Occupied") then
-			spawnCageAt(pt,1,uid,farm:GetAttribute("FarmId"))
+		if farm.Parent
+			and plr.Parent                      -- player still in game
+			and Players:GetPlayerByUserId(uid)  -- owner online (belt & suspenders)
+			and not pt:GetAttribute("Occupied") then
+
+			spawnCageAt(pt, 1, uid, farm:GetAttribute("FarmId"))
 		end
 	end
 end

@@ -29,7 +29,7 @@ layout.VerticalAlignment=Enum.VerticalAlignment.Bottom
 layout.Padding=UDim.new(0,8)
 layout.Parent=holder
 
-local ICONS={Grow1="rbxassetid://76152672646574",Grow2="rbxassetid://76152672646574",Mut="rbxassetid://76152672646574"}
+local ICONS={Grow1="rbxassetid://112342845329364",Grow2="rbxassetid://138683585422682",Mut="rbxassetid://78992776859216"}
 local LABELS={Grow1="Small",Grow2="Medium",Mut="Magic"}
 
 do

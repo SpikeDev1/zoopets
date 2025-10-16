@@ -12,11 +12,18 @@ sg.DisplayOrder=5
 sg.Parent=pl:WaitForChild("PlayerGui")
 
 local frame=Instance.new("Frame",sg)
-frame.AnchorPoint=Vector2.new(0,1)
-frame.Position=UDim2.new(0,10,1,-10)
+frame.AnchorPoint = Vector2.new(0, 1)                  -- bottom-left anchor
+frame.Position    = UDim2.new(0, 2, 1, -2)             -- closer to corner (8px from edges)
 frame.Size=UDim2.new(0,220,0,44)
 frame.BackgroundColor3=Color3.fromRGB(20,20,20)
 frame.BackgroundTransparency=0.2
+
+
+-- Add a UIScale to shrink the whole widget (frame + text) by 20%
+local uiScale = frame:FindFirstChildOfClass("UIScale") or Instance.new("UIScale")
+uiScale.Scale = 0.8                                     -- -20%
+uiScale.Parent = frame
+
 
 local corner=Instance.new("UICorner",frame); corner.CornerRadius=UDim.new(0,8)
 

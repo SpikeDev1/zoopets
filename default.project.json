@@ -2,24 +2,13 @@
   "name": "Monsters",
   "tree": {
     "$className": "DataModel",
-    "ReplicatedStorage": {
-      "$className": "ReplicatedStorage",
-      "src": { "$path": "src/ReplicatedStorage" }
-    },
-    "ServerScriptService": {
-      "$className": "ServerScriptService",
-      "src": { "$path": "src/ServerScriptService" }
-    },
+    "ReplicatedStorage": { "$path": "src/ReplicatedStorage" },
+    "ServerScriptService": { "$path": "src/ServerScriptService" },
     "StarterPlayer": {
       "$className": "StarterPlayer",
-      "StarterPlayerScripts": {
-        "$className": "StarterPlayerScripts",
-        "src": { "$path": "src/StarterPlayer/StarterPlayerScripts" }
-      }
+      "StarterPlayerScripts": { "$path": "src/StarterPlayer/StarterPlayerScripts" }
     },
-    "StarterGui": {
-      "$className": "StarterGui",
-      "src": { "$path": "src/StarterGui" }
-    }
+    "StarterGui": { "$path": "src/StarterGui" },
+    "StarterPack": { "$path": "src/StarterPack" }
   }
 }

@@ -1,0 +1,13 @@
+{
+	"nodes":[
+		{"id":"c522f15c4c8abc09","type":"file","file":"notes/Character.md","x":-800,"y":240,"width":640,"height":50},
+		{"id":"978a3590b3078482","type":"file","file":"notes/Mushrooms Spawn System.md","x":80,"y":-80,"width":560,"height":50},
+		{"id":"7aba53aff631eea9","type":"file","file":"notes/Mushroom.md","x":1120,"y":80,"width":520,"height":50},
+		{"id":"0c4a9385615014dc","type":"file","file":"notes/Pickup System.md","x":120,"y":290,"width":480,"height":50}
+	],
+	"edges":[
+		{"id":"62f8a717fae4fc41","fromNode":"978a3590b3078482","fromSide":"right","toNode":"7aba53aff631eea9","toSide":"left"},
+		{"id":"abaa732f2a85587a","fromNode":"c522f15c4c8abc09","fromSide":"right","toNode":"0c4a9385615014dc","toSide":"left"},
+		{"id":"c434d0311422812a","fromNode":"0c4a9385615014dc","fromSide":"right","toNode":"7aba53aff631eea9","toSide":"left"}
+	]
+}
